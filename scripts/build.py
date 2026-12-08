@@ -59,17 +59,29 @@ try:
 except Exception:
     _d = datetime.date.today()
 updated = _d.strftime("%B %-d, %Y")
+jsonld = json.dumps({
+    "@context": "https://schema.org", "@type": "Person", "name": ME,
+    "url": "https://mahdisabbaghi.github.io/", "image": "https://mahdisabbaghi.github.io/assets/photo.jpg",
+    "jobTitle": "PhD student", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Pennsylvania"},
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "Sharif University of Technology"},
+    "knowsAbout": ["Large language models", "Post-training", "Reinforcement learning", "Distillation", "AI safety"],
+    "sameAs": [l["href"] for l in profile["links"] if l["href"].startswith("http")],
+})
 
 page = f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{ME}</title>
-<meta name="description" content="{ME}: PhD student at the University of Pennsylvania working on post-training of large language models.">
+<title>{ME} · University of Pennsylvania</title>
+<link rel="canonical" href="https://mahdisabbaghi.github.io/">
+<script type="application/ld+json">{jsonld}</script>
+<meta name="description" content="{ME} is a PhD student at the University of Pennsylvania working on post-training of large language models: reinforcement learning, distillation and fine-tuning.">
 <meta property="og:title" content="{ME}">
 <meta property="og:description" content="PhD student at UPenn working on post-training of large language models.">
-<meta property="og:image" content="assets/photo.jpg">
+<meta property="og:image" content="https://mahdisabbaghi.github.io/assets/photo.jpg">
+<meta property="og:url" content="https://mahdisabbaghi.github.io/">
+<meta property="og:type" content="profile">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23011F5B'/><text x='16' y='22' font-family='Georgia' font-size='17' fill='white' text-anchor='middle'>MS</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
@@ -150,4 +162,10 @@ footer {{ margin-top:72px; padding-top:16px; border-top:1px solid var(--rule); c
 
 (ROOT / "index.html").write_text(page)
 (ROOT / ".nojekyll").write_text("")
+(ROOT / "robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: https://mahdisabbaghi.github.io/sitemap.xml\n")
+(ROOT / "sitemap.xml").write_text(f"""<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://mahdisabbaghi.github.io/</loc><lastmod>{_d.isoformat()}</lastmod></url>
+</urlset>
+""")
 print("built index.html:", len(sel), "papers,", len(news), "news")

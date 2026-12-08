@@ -14,7 +14,8 @@
     "tag": "Preprint",
     "selected": true,
     "links": {
-      "code": "https://github.com/Helloworld10011/AOPD"
+      "code": "https://github.com/Helloworld10011/AOPD",
+      "slides": "assets/slides/aopd.pdf"
     }
   },
   {
@@ -50,7 +51,8 @@
     "tag": "NeurIPS",
     "selected": true,
     "links": {
-      "code": "https://github.com/Helloworld10011/FRPO"
+      "code": "https://github.com/Helloworld10011/FRPO",
+      "slides": "assets/slides/frpo.pdf"
     }
   },
   {
@@ -70,7 +72,8 @@
     "tag": "ICML",
     "selected": true,
     "links": {
-      "code": "https://github.com/Helloworld10011/Adversarial-Reasoning"
+      "code": "https://github.com/Helloworld10011/Adversarial-Reasoning",
+      "slides": "assets/slides/adv-reasoning.pdf"
     }
   },
   {

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "aopd",
+    "arxiv": "2610.31563",
+    "title": "When to Follow the Teacher: Advantage-Based On-Policy Distillation",
+    "authors": [
+      "Mahdi Sabbaghi",
+      "George J. Pappas",
+      "Hamed Hassani",
+      "Adel Javanmard"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "tag": "Preprint",
+    "selected": true,
+    "links": {
+      "code": "https://github.com/Helloworld10011/AOPD"
+    }
+  },
+  {
+    "id": "infosft",
+    "arxiv": "2605.14967",
+    "title": "InfoSFT: Learn More and Forget Less with Information-Aware Token Weighting",
+    "authors": [
+      "Mahdi Sabbaghi",
+      "George J. Pappas",
+      "Adel Javanmard",
+      "Hamed Hassani"
+    ],
+    "venue": "NeurIPS 2026",
+    "year": 2026,
+    "tag": "NeurIPS",
+    "selected": true,
+    "links": {
+      "code": "https://github.com/Helloworld10011/InfoSFT"
+    }
+  },
+  {
+    "id": "frpo",
+    "arxiv": "2602.08813",
+    "title": "Robust Policy Optimization to Prevent Catastrophic Forgetting",
+    "authors": [
+      "Mahdi Sabbaghi",
+      "George J. Pappas",
+      "Adel Javanmard",
+      "Hamed Hassani"
+    ],
+    "venue": "NeurIPS 2026",
+    "year": 2026,
+    "tag": "NeurIPS",
+    "selected": true,
+    "links": {
+      "code": "https://github.com/Helloworld10011/FRPO"
+    }
+  },
+  {
+    "id": "adv-reasoning",
+    "arxiv": "2502.01633",
+    "title": "Adversarial Reasoning at Jailbreaking Time",
+    "authors": [
+      "Mahdi Sabbaghi",
+      "Paul Kassianik",
+      "George J. Pappas",
+      "Yaron Singer",
+      "Amin Karbasi",
+      "Hamed Hassani"
+    ],
+    "venue": "ICML 2025",
+    "year": 2025,
+    "tag": "ICML",
+    "selected": true,
+    "links": {
+      "code": "https://github.com/Helloworld10011/Adversarial-Reasoning"
+    }
+  },
+  {
+    "id": "bsd",
+    "arxiv": "2506.06414",
+    "title": "Benchmarking Misuse Mitigation Against Covert Adversaries",
+    "authors": [
+      "Davis Brown*",
+      "Mahdi Sabbaghi*",
+      "Luze Sun",
+      "Alexander Robey",
+      "George J. Pappas",
+      "Eric Wong",
+      "Hamed Hassani"
+    ],
+    "venue": "NeurIPS 2025 Workshop on Biosecurity Safeguards for Generative AI",
+    "year": 2025,
+    "tag": "NeurIPS",
+    "selected": true,
+    "links": {
+      "code": "https://github.com/davisrbr/bsd-misuse",
+      "dataset": "https://huggingface.co/datasets/BrachioLab/BSD"
+    }
+  },
+  {
+    "id": "foundation-sec",
+    "arxiv": "2601.21051",
+    "title": "Llama-3.1-FoundationAI-SecurityLLM-Reasoning-8B Technical Report",
+    "authors": [
+      "Z. Yang",
+      "E. Li",
+      "J. He",
+      "A. Priyanshu",
+      "B. Saglam",
+      "P. Kassianik",
+      "Mahdi Sabbaghi",
+      "et al."
+    ],
+    "venue": "Technical report",
+    "year": 2026,
+    "tag": "Report",
+    "selected": false,
+    "links": {}
+  },
+  {
+    "id": "length-gen",
+    "arxiv": "2406.01895",
+    "title": "Explicitly Encoding Structural Symmetry is Key to Length Generalization in Arithmetic Tasks",
+    "authors": [
+      "Mahdi Sabbaghi",
+      "George J. Pappas",
+      "Hamed Hassani",
+      "Surbhi Goel"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2024,
+    "tag": "Preprint",
+    "selected": false,
+    "links": {}
+  }
+]

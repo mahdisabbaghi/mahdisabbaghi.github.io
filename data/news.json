@@ -1,0 +1,22 @@
+[
+  {
+    "date": "2026-12",
+    "text": "I'll be in Atlanta for NeurIPS 2026 (Dec 9–13), presenting <a href=\"#infosft\">InfoSFT</a> and <a href=\"#frpo\">FRPO</a>. Say hi if you're around!"
+  },
+  {
+    "date": "2026-10",
+    "text": "Gave a talk at the <a href=\"https://simons.berkeley.edu/\">Simons Institute for the Theory of Computing</a> and released <a href=\"#aopd\">AOPD</a>: when should a student actually follow its teacher in on-policy distillation?"
+  },
+  {
+    "date": "2026-09",
+    "text": "Two papers accepted at NeurIPS 2026: <a href=\"#infosft\">InfoSFT</a> and <a href=\"#frpo\">FRPO</a>, on fine-tuning that learns more and forgets less."
+  },
+  {
+    "date": "2025-12",
+    "text": "Presented <a href=\"#bsd\">BSD</a>, our benchmark for covert misuse and stateful defenses, at the NeurIPS 2025 Workshop on Biosecurity Safeguards for Generative AI."
+  },
+  {
+    "date": "2025-05",
+    "text": "<a href=\"#adv-reasoning\">Adversarial Reasoning at Jailbreaking Time</a> was accepted at ICML 2025."
+  }
+]

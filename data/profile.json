@@ -1,0 +1,39 @@
+{
+  "name": "Mahdi Sabbaghi",
+  "title": "PhD student, University of Pennsylvania",
+  "photo": "assets/photo.jpg",
+  "bio": [
+    "I am a fifth-year Ph.D. student in Electrical and Systems Engineering at the University of Pennsylvania, advised by <a href=\"https://www.engineering.upenn.edu/~hassani/\">Hamed Hassani</a> and <a href=\"https://georgejpappas.org/\">George J. Pappas</a>.",
+    "I work on post-training large language models, spanning reinforcement learning, distillation and fine-tuning. I am especially interested in what makes a learning signal informative: how models can acquire new capabilities that generalize to unseen problems without forgetting what they already know.",
+    "Previously, I worked on AI safety, studying jailbreaking and covert misuse of language models. Before Penn, I studied Electrical Engineering and Physics at Sharif University of Technology."
+  ],
+  "links": [
+    {
+      "label": "Email",
+      "href": "mailto:smahdi@engineering.upenn.edu"
+    },
+    {
+      "label": "CV",
+      "href": "assets/Mahdi_Sabbaghi_CV.pdf"
+    },
+    {
+      "label": "Google Scholar",
+      "href": "https://scholar.google.com/citations?user=6tJoc8YAAAAJ&hl=en"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/Helloworld10011"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/mahdi-sabbaghi/"
+    },
+    {
+      "label": "X",
+      "href": "https://x.com/MahdiSabbaghi98"
+    }
+  ],
+  "github_user": "Helloworld10011",
+  "arxiv_author": "Mahdi Sabbaghi",
+  "scholar": "https://scholar.google.com/citations?user=6tJoc8YAAAAJ&hl=en"
+}
